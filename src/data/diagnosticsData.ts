@@ -1,12 +1,21 @@
+import heroImg from '../assets/images/hero_diagnostic_imaging_1795599803486.jpg';
+import bloodLabImg from '../assets/images/blood_lab_precision_1795599807579.jpg';
+import ultrasoundImg from '../assets/images/ultrasound_suite_1795599805099.jpg';
+import xrayImg from '../assets/images/xray_imaging_room_1795599805058.jpg';
+import ecgImg from '../assets/images/cardiac_ecg_testing_1795599806131.jpg';
+import tmtImg from '../assets/images/tmt_treadmill_suite_1795599822141.jpg';
+import consultationImg from '../assets/images/doctor_consultation_1795599806851.jpg';
+import receptionImg from '../assets/images/diagnostic_centre_reception_1795599809325.jpg';
+
 export const IMAGES = {
-  hero: '/src/assets/images/hero_diagnostic_imaging_1795599803486.jpg',
-  bloodLab: '/src/assets/images/blood_lab_precision_1795599807579.jpg',
-  ultrasound: '/src/assets/images/ultrasound_suite_1795599805099.jpg',
-  xray: '/src/assets/images/xray_imaging_room_1795599805058.jpg',
-  ecg: '/src/assets/images/cardiac_ecg_testing_1795599806131.jpg',
-  tmt: '/src/assets/images/tmt_treadmill_suite_1795599822141.jpg',
-  consultation: '/src/assets/images/doctor_consultation_1795599806851.jpg',
-  reception: '/src/assets/images/diagnostic_centre_reception_1795599809325.jpg',
+  hero: heroImg,
+  bloodLab: bloodLabImg,
+  ultrasound: ultrasoundImg,
+  xray: xrayImg,
+  ecg: ecgImg,
+  tmt: tmtImg,
+  consultation: consultationImg,
+  reception: receptionImg,
 } as const;
 
 export const CENTRE_INFO = {
