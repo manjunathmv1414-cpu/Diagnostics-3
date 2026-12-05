@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --color-electric-yellow: #F1D302;
+  --color-midnight-slate: #2B2D42;
+  --color-medical-crimson: #EC0B43;
+  --color-warm-cream: #F6EFD9;
+  --color-pure-white: #FFFFFF;
+  --color-soft-grey: #E8E8E8;
+  --color-muted-slate: #737789;
+  --color-pale-yellow: #FFF6C7;
+  --color-light-crimson: #FCE5EB;
+  --color-deep-charcoal: #171923;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #2B2D42;
+    background-color: #F6EFD9;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #EC0B43;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Swiss precision subtle diagnostic grid pattern */
+.bg-swiss-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(246, 239, 217, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(246, 239, 217, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-swiss-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(43, 45, 66, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(43, 45, 66, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Compositor-only hero scanning beam animation */
+@keyframes scanBeam {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.9;
+  }
+  85% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(520%);
+    opacity: 0;
+  }
+}
+
+.animate-scan-beam {
+  animation: scanBeam 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  will-change: transform, opacity;
+}
+
+/* Compositor-friendly ECG decorative trace sweep */
+@keyframes ecgTrace {
+  0% {
+    stroke-dashoffset: 1200;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-ecg-trace {
+  stroke-dasharray: 1200;
+  animation: ecgTrace 7s linear infinite;
+}
+
+/* Respect reduced motion preferences strictly */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-scan-beam,
+  .animate-ecg-trace {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

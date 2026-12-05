@@ -1,0 +1,6 @@
+{
+  "name": "Sutra Diagnostics",
+  "description": "Precision diagnostic centre and medical testing services in Bengaluru offering Blood Labs, Ultrasound, Digital X-Ray, ECG, TMT, Preventive Health Packages in INR, and Specialist Consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
